@@ -165,7 +165,7 @@ The Jailbreak needs to be re-enabled every time the PS5 is shut down/restarted. 
 
 
 <details>
-<summary><h3>Step 1.5: Install  plugins and applications for Jailbroken PS5</h3></summary>
+<summary><h3>Step 1.5: Download plugins and applications for Jailbroken PS5</h3></summary>
 There are useful plugins that every PS5 would benefit from having installed
 
 <details>
