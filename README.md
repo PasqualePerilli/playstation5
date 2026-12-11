@@ -223,3 +223,8 @@ Back at your computer:
 </details>
 
 </details>
+
+<details>
+<summary><h2>Step 2: Install plugins on PS5</h2></summary>
+Not yet completed
+</details>
