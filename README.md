@@ -7,6 +7,9 @@
 - An internet connection
 - A USB drive (either a SSD or a USB stick) formatted in FAT32/exFAT
 
+## Step 0: Disable your VPN
+If your computer is connected to a VPN, please disable it before proceeding.
+
 ## Step 1: Download files
 
 ### Step 1.1: Download WebKit Autoloader
