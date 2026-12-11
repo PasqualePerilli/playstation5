@@ -1,29 +1,43 @@
 # Playstation 5 JailBreak
 
-## Pre-requisites
+<details>
+<summary><h2>Pre-requisites</h2></summary>
 
-- A computer with python installed
+- A computer with python 3.x installed
 - A PS5 with a firmware up to version 13.60
 - An internet connection
 - A USB drive (either a SSD or a USB stick) formatted in FAT32/exFAT
+</details>
 
-## Step 0: Disable your VPN
+<details>
+<summary><h2> Step 0: Disable your VPN </h2></summary>
 If your computer is connected to a VPN, please disable it before proceeding.
+</details>
 
-## Step 1: Download files
+<details>
+<summary><h2>Step 1: Download files</h2></summary>
 
-### Step 1.1: Download WebKit Autoloader
+<details>
+<summary><h3>Step 1.1: Download WebKit Autoloader</h3></summary>
 
-#### Step 1.1.a: Linux / BSD / apple computer
+<details>
+<summary><h4>Step 1.1.a: Linux / BSD / apple computer</h4></summary>
 Scroll to the bottom of the page, then download the file having a name ending with ".py" from: https://github.com/itsPLK/ps5-webkit-autoloader/releases/latest
 If asked, choose the "Downloads" folder of your user.
+</details>
 
-#### Step 1.1.b: Windows
+<details>
+<summary><h4>Step 1.1.b: Windows</h4></summary>
 Scroll to the bottom of the page, then download the file having a name ending with ".exe" from: https://github.com/itsPLK/ps5-webkit-autoloader/releases/latest
+</details>
 
-### Step 1.2: Activate WebKit Autoloader on your computer
+</details>
 
-#### Step 1.2.a: Linux/ BSD / apple computer
+<details>
+<summary><h3>Step 1.2: Activate WebKit Autoloader on your computer</h3></summary>
+
+<details>
+<summary><h4>Step 1.2.a: Linux/ BSD / apple computer</h4></summary>
 Open your terminal application and run the following command:
 
 ```sh
@@ -63,7 +77,10 @@ You will see something like this:
 
 **Keep the window open**
 
-#### Step 1.2.b: Windows computer
+</details>
+
+<details>
+<summary><h4>Step 1.2.b: Windows computer</h4></summary>
 Go to your Downloads folder, find the webkit-autoloader-host exe file and double click it.
 You will see a blue window, alerting you that "Windows protected your PC". There is a small underlined "More info" text. Click it. Once you do, you will see a "Run anyway" button appearing at the bottom of the window. Click the "Run anyway" button.
 Another window, this time from Windows Security, will appear. It will ask you whether to allow access to public and private networks to the webkit autoloader. Click "Allow". Then, you will see a terminal window displaying something like this:
@@ -97,8 +114,12 @@ webkit-autoloader-host_v0.9.py:35107: DeprecationWarning: ssl.TLSVersion.TLSv1 i
 **Write down the numbers from the line "Set the PS5 DNS to "**, as you will need them. In my case, the numbers are: 192.168.178.50
 
 **Keep the window open**
+</details>
 
-## Step 1.3: Activating the WebKit Autoloader on the Playstation 5 for the first time
+</details>
+
+<details>
+<summary><h2>Step 1.3: Activating the Jailbreak on the PS5 for the first time</h2></summary>
 
 - Turn on the PS5
 - Go to Settings
@@ -131,40 +152,54 @@ webkit-autoloader-host_v0.9.py:35107: DeprecationWarning: ssl.TLSVersion.TLSv1 i
 - In the right pane, switch the "Connect to the Internet" toggle **OFF**
 - Congratulations, you now have a jailbroken PS5
 
-## Step 1.4: Re-enabling the Jailbreak after restarting/shutting down the PS5
+</details>
+
+<details>
+<summary><h2>Step 1.4: Re-enabling the Jailbreak</h2></summary>
+The Jailbreak needs to be re-enabled every time the PS5 is shut down/restarted. Follow the steps below:
 - Turn on the PS5
 - Navigate to the "Media" section
 - Find the "WebKit Autoloader" application
 - Wait for the installation to complete
+</details>
 
-## Step 1.5: Install  plugins and applications for Jailbroken PS5
+
+<details>
+<summary><h2>Step 1.5: Install  plugins and applications for Jailbroken PS5</h2></summary>
 There are useful plugins that every PS5 would benefit from having installed
 
-### Step 1.5.1: Shadow Mount plus plugin (mandatory)
+<details>
+<summary><h3>Step 1.5.1: Shadow Mount plus plugin (mandatory)</h3></summary>
 This plugin allows the PS5 to load external USB drives/sticks.
 Back at your computer: 
 - Go to: https://github.com/drakmor/ShadowMountPlus/releases/latest
 - Scroll down to the bottom of the page
 - Download shadowmountplus.elf
 - Copy shadowmountplus.elf to the USB drive/stick (in the main directory, not in a subfolder)
+</details>
 
-### Step 1.5.2: Kstuff plugin (mandatory)
+<details>
+<summary><h3>Step 1.5.2: Kstuff plugin (mandatory)</h3></summary>
 This plugin allows you to run backup games.
 Back at your computer:
 - Go to: https://github.com/EchoStretch/kstuff-ng/releases/latest
 - Scroll down to the bottom of the page
 - Download kstuff.elf
 - Copy kstuff.elf to the USB drive/stick (in the main directory, not in a subfolder)
+</details>
 
-### Step 1.5.3: NanoDNS plugin (mandatory if you connect the PS5 to the internet)
+<details>
+<summary><h3>Step 1.5.3: NanoDNS plugin (mandatory if you connect the PS5 to the internet)</h3></summary>
 This plugin allows you to connect the PS5 to the internet, without connecting to Sony's servers
 Back at your computer:
 - Go to: https://github.com/drakmor/nanoDNS/releases/latest
 - Scroll down to the bottom of the page
 - Download nanodns.elf
 - Copy nanodns.elf to the USB drive/stick (in the main directory, not in a subfolder)
+</details>
 
-### Step 1.5.4: ProsperoEden-Encore application (optional)
+<details>
+<summary><h3>Step 1.5.4: ProsperoEden-Encore application (optional)</h3></summary>
 This plugin allows you to run Nintendo Switch backups on your PS5
 Back at your computer:
 - Go to: https://github.com/niakw/ProsperoEden-Encore/releases/latest
@@ -172,8 +207,10 @@ Back at your computer:
 - Download Eden-Encore-56293953-FTP-PPSA99008.zip
 - On your USB drive/stick, create a folder named `homebrew` (all lowercase, it's important)
 - Extract the contents of Eden-Encore-56293953-FTP-PPSA99008.zip to the USB drive/stick's "homebrew" folder
+</details>
 
-### Step 1.5.5: RetroArch application (optional)
+<details>
+<summary><h3>Step 1.5.5: RetroArch application (optional)</h3></summary>
 This plugin allows you to run games from previous consoles on your PS5.
 Back at your computer:
 - Go to: https://github.com/niakw/ProsperoEden-Encore/releases/latest
@@ -181,3 +218,8 @@ Back at your computer:
 - Download PS5_RetroArch.zip 
 - On your USB drive/stick, create a folder named `homebrew` (all lowercase, it's important)
 - Extract the contents of PS5_RetroArch.zip to the USB drive/stick's "homebrew" folder
+</details>
+  
+</details>
+
+</details>
