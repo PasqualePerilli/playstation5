@@ -119,7 +119,7 @@ webkit-autoloader-host_v0.9.py:35107: DeprecationWarning: ssl.TLSVersion.TLSv1 i
 </details>
 
 <details>
-<summary><h2>Step 1.3: Activating the Jailbreak on the PS5 for the first time</h2></summary>
+<summary><h3>Step 1.3: Activating the Jailbreak on the PS5 for the first time</h3></summary>
 
 - Turn on the PS5
 - Go to Settings
@@ -155,7 +155,7 @@ webkit-autoloader-host_v0.9.py:35107: DeprecationWarning: ssl.TLSVersion.TLSv1 i
 </details>
 
 <details>
-<summary><h2>Step 1.4: Re-enabling the Jailbreak</h2></summary>
+<summary><h3>Step 1.4: Re-enabling the Jailbreak</h3></summary>
 The Jailbreak needs to be re-enabled every time the PS5 is shut down/restarted. Follow the steps below:
 - Turn on the PS5
 - Navigate to the "Media" section
@@ -165,7 +165,7 @@ The Jailbreak needs to be re-enabled every time the PS5 is shut down/restarted. 
 
 
 <details>
-<summary><h2>Step 1.5: Install  plugins and applications for Jailbroken PS5</h2></summary>
+<summary><h3>Step 1.5: Install  plugins and applications for Jailbroken PS5</h3></summary>
 There are useful plugins that every PS5 would benefit from having installed
 
 <details>
